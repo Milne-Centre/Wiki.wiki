@@ -7,3 +7,5 @@ For sharing useful information relevant to working in the Milne Centre @ Univers
 - know a really good restaurant?
 
 Why let others reinvent the wheel... share your wisdom here (because the University won't host a wiki for us).
+
+[Planetarium](https://.com)
