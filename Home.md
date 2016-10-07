@@ -8,4 +8,14 @@ For sharing useful information relevant to working in the Milne Centre @ Univers
 
 Why let others reinvent the wheel... share your wisdom here (because the University won't host a wiki for us).
 
-[Planetarium](https://.com)
+## Some pages [currently empty as markers for the kind of content we can have here]
+
+- [Planetarium](https://github.com/Milne-Centre/Wiki/wiki/Planetarium)
+- SSH to your university machine from outside the network
+- How to update your university webpage
+- How to install Jupyter
+- HPC
+- Using github respositories
+- Observing events
+- The monolith
+- Coffee club?
