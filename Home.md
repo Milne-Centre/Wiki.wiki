@@ -12,6 +12,7 @@ Why let others reinvent the wheel... share your wisdom here (because the Univers
 
 - [Planetarium](https://github.com/Milne-Centre/Wiki/wiki/Planetarium)
 - SSH to your university machine from outside the network
+- Regular meetings
 - How to update your university webpage
 - How to install Jupyter
 - HPC
