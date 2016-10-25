@@ -21,6 +21,3 @@ Why let others reinvent the wheel... share your wisdom here (because the Univers
 - Observing events
 - The monolith
 - Coffee club?
-
-
-[A test paper](https://github.com/Milne-Centre/Wiki/blob/master/gaiaeso.pdf)
