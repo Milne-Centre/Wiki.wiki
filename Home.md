@@ -11,7 +11,7 @@ Why let others reinvent the wheel... share your wisdom here (because the Univers
 ## Some pages [currently empty as markers for the kind of content we can have here]
 
 - [Guide for new postgrads](https://github.com/Milne-Centre/Wiki/wiki/Guide-for-new-postgrads)
-- [Reminders](https://github.com/Milne-Centre/Wiki/wiki/Reminders)
+- [Reminders and links to records](https://github.com/Milne-Centre/Wiki/wiki/Reminders)
 - [Planetarium](https://github.com/Milne-Centre/Wiki/wiki/Planetarium)
 - SSH to your university machine from outside the network
 - Regular meetings
