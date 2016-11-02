@@ -13,7 +13,7 @@ Why let others reinvent the wheel... share your wisdom here (because the Univers
 - [Guide for new postgrads](https://github.com/Milne-Centre/Wiki/wiki/Guide-for-new-postgrads)
 - [Reminders and links to records](https://github.com/Milne-Centre/Wiki/wiki/Reminders)
 - [Planetarium](https://github.com/Milne-Centre/Wiki/wiki/Planetarium)
-- SSH to your university machine from outside the network
+- [Remote access to the University network](https://share.hull.ac.uk/Services/ICT/SitePages/VPN%20-%20Working%20Remotely.aspx)
 - [Regular meetings](https://github.com/Milne-Centre/Wiki/wiki/Regular-Meetings)
 - How to update your university webpage
 - How to install Jupyter
