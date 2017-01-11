@@ -15,6 +15,7 @@ Why let others reinvent the wheel... share your wisdom here (because the Univers
 - [Planetarium](https://github.com/Milne-Centre/Wiki/wiki/Planetarium)
 - [Remote access to the University network](https://share.hull.ac.uk/Services/ICT/SitePages/VPN%20-%20Working%20Remotely.aspx)
 - [Regular meetings](https://github.com/Milne-Centre/Wiki/wiki/Regular-Meetings)
+- [Disk Storage](https://github.com/Milne-Centre/Wiki/wiki/Disk-Storage)
 - How to update your university webpage
 - How to install Jupyter
 - HPC
