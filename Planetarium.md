@@ -2,11 +2,18 @@
 
 Optimal Setup
 
-laptop on fold-down flap
+Place the Newtonian on the floor to get good coverage of the dome.
+Put the laptop on fold-down flap
 Extend the flat mirror support as far as possible and sit the projector as far back as possible.
 Use the projector feet to elevate it by about an inch so it doesn't rest on the wooden block.
 Flat mirror only has to include the whole image and be inclined. 
 Main mirror slider about halfway along the rail.
+Incline the flat mirror to get an even coverage on the Newtonian and then adjust the Newtonian to get a low horizon. You don't need much of the image behind the mirror.
+Adjust the zoom and focus on the projector to improve the image.
+
+Keeping the fan up high can cause the edge to lift slightly and allow light in but it will be a lot cooler that way.
+
+
 
 [Planetarium Specs](http://www.eplanetarium.com/dome_2-ring.php)
 
