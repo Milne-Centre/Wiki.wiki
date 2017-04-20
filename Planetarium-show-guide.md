@@ -2,7 +2,7 @@
 
 Below is an example run structure for the planetarium.  This guide is based on shows for primary schools, for secondary schools/the public early sections can be removed (ie. all the solar system stuff) and later points developed with more detail (ie. talk more about fusion etc.) and possibly open with SDSS movie.
 
-Runtime: 1hr
+**Runtime: 1hr**
 
 Have background movie running, eg. Rocket man.  After introducing yourself ask the children what they can tell you about space.  There will be a whole range of facts, some right some wrong, make sure to pick up on those that tie in with what is going to be talked about.  This can fill a good 5 minutes.
 
@@ -20,10 +20,25 @@ Move onto Jovian Planets (Good to show image of all) - Before, ask leading quest
 
 Now you are done with the planets (though with current news, maybe mention planet Nine?)  Talk about the Sun!  Show an image comparing the size of the planets to the Sun, give some facts and figures as to size.  It is difficult to say much about the Sun without it going beyond the level of primary schools (Secondary won't have a problem) but you can ask the kids what it might be like on the surface of the Sun.  Tell them hot hot it would be, and show NASA flare video.  Tell them massive explosions are common on the sun, and tell them how they are bright not only in light we see, but also in x-rays (ask if anyone has broken a bone).  These explosions are so massive that they can affect us here on Earth, say how they can cause power cuts.
 
-Now, move to other Stars, the Sun isn't a one off, in fact it is in a vast collection of stars, the Milky way.  Use artists image, followed by version with labels to show where we are.  Talk about how long it takes light at the center of the galaxy to get to us.  Now point out that the Milky way isn't a one off, talk about Andromeda, our closest neighbor (Just forget about Magellanic clouds...).  Now, transition to the SDSS video.  Explain how these are the results of an all sky survey, and that these are all actual images.  You can go back and pause at ~14 seconds to show different types of galaxies.
+Now, move to other Stars, the Sun isn't a one off, in fact it is in a vast collection of stars, the Milky way.  Use artists image, followed by version with labels to show where we are.  Talk about how long it takes light at the center of the galaxy to get to us.  Now point out that the Milky way isn't a one off, talk about Andromeda, our closest neighbor (Just forget about Magellanic clouds...).  This can be a good slot to include Black Holes, asking what may be at the center of these galaxies, then showing a representation of a black hole (You can also point out that some stars can become black holes when they die, and that you will talk more about this later).
+
+NOTE: SDSS or the Sun would be a good place to start with secondary schools.
+
+Now, transition to the SDSS video.  Explain how these are the results of an all sky survey, and that these are all actual images.  You can go back and pause at ~14 seconds to show different types of galaxies.  Make a point of the fact that we can't watch galaxies evolve due to the huge timescales of their dynamics, and explain that instead, we use simulations.  Go to Illustris video, and and stop at each important point - make sure to highlight that the video ( a few minutes long) represents ~7 billion years of evolution - If primary schools, put this in terms of lifetimes of the Earth.  If the audience is secondary school/public and you talk about dark matter (Blue in the simulation).  Point out that DM seeds the universe, and causes gas (green) to start to coalesce.  Soon enough, stars and galaxies form (orange).  Eventually we see bubble-like explosions - These are the deaths of stars that can drive star-burst star formation.  These supernova are a good point to use to link to...
+
+.. The Supernova video!  Talk about the cause of the stars death leveled to whoever the audience is.  If primary, then best to leave it at having 'ran out of fuel', if higher then can talk in more detail about Fusion and hydrodynamic equilibrium.  You can also mention red giant phase here.  It is best to pause and describe the star first in terms of its age and that it is about to run out of fuel, then let the video play.  This is a great vid as it always gets 'wows' from the crowd when the supernova kicks in - some will say they have been blinded!  Let the video play out then start to talk about what is left over.  The planetary nebula contains heavy elements produced in the core of the star and during the explosion that will go on to form over stars and planets.  You can ask the question of which elements do you think will be in there - you'll usually have answers of stuff up to Iron.  This is then a good platform to lead into exoplanets.
+
+Here I have often used Trappist-1 as an example, though this will be old news soon...  For exoplanets it is important to first explain how they are forming from what is left from supernova (point out that this is the case for us too!).  Now you can show the orbit Trappist video and talk about how we have found planets orbiting other stars (if an older audience you can explain how we see them, maybe an image or video showing this would be good here?).  Ask the audience to remember back to what made Earth so special (orbital distance, temperature, atmosphere, rocky etc) and point out that 4 of the Trappist planets are found to be within this Goldilocks zone where water may exist on the surface.  The second trappist video serves well to show what it may look like on one of these planets.  You can also point out that the other planets would appear much larger than Venus/Mars do to us on Earth.  The proximity also means there is much larger gravitational interaction between the planets, meaning they would have a tidal system quite different to ours (if there was liquid water).  Now, this topic will generally spark a number of alien related questions which are always great fun to answer.
+
+This is a good point to stop for questions.  If time allows, you can move on to Stellarium to show the audience what will be in the night sky that night.  Good objects to look for are planets such as Mars and Jupiter.  Use Orion to point to Mars.  You can also point out stars like Sirius.  Finally, look for Andromeda using Cassiopeia.
+
+And there you go!
 
 
-Final Notes:
+**Final Notes:**
 1. Don't be afraid to shut up at times: certain videos are best when you give the audience some time to view it.
 2. When you are talking, you effectively have to be almost shouting in order to be heard everywhere, project your voice!  Incidentally, if it is a secondary school group and they are getting a bit talkative, raising your own volume can get them to quiet up.  If this doesn't work, don't forget their teachers are there.
-3. 
+3. Primary schools need much more interaction than any other group to keep them engaged, especially if it is an hour show.  Ask them lots of questions, you will find this makes them confident enough to put up their hands to ask you questions at times.
+
+**Questions?**
+Talk to me (Connor) or Gareth.
