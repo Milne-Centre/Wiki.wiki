@@ -20,4 +20,10 @@ Move onto Jovian Planets (Good to show image of all) - Before, ask leading quest
 
 Now you are done with the planets (though with current news, maybe mention planet Nine?)  Talk about the Sun!  Show an image comparing the size of the planets to the Sun, give some facts and figures as to size.  It is difficult to say much about the Sun without it going beyond the level of primary schools (Secondary won't have a problem) but you can ask the kids what it might be like on the surface of the Sun.  Tell them hot hot it would be, and show NASA flare video.  Tell them massive explosions are common on the sun, and tell them how they are bright not only in light we see, but also in x-rays (ask if anyone has broken a bone).  These explosions are so massive that they can affect us here on Earth, say how they can cause power cuts.
 
-Now, move to other Stars, the Sun isn't a one off, in fact it is in a vast collection of stars, the Milky way.  Use artists image, followed by version with labels to show where we are.  Talk about how long it takes light at the center of the galaxy to get to us.  Now point out that the Milky way isn't a one off, talk about Andromeda, our closest neighbor (Just forget about Magellanic clouds...)
+Now, move to other Stars, the Sun isn't a one off, in fact it is in a vast collection of stars, the Milky way.  Use artists image, followed by version with labels to show where we are.  Talk about how long it takes light at the center of the galaxy to get to us.  Now point out that the Milky way isn't a one off, talk about Andromeda, our closest neighbor (Just forget about Magellanic clouds...).  Now, transition to the SDSS video.  Explain how these are the results of an all sky survey, and that these are all actual images.  You can go back and pause at ~14 seconds to show different types of galaxies.
+
+
+Final Notes:
+1. Don't be afraid to shut up at times: certain videos are best when you give the audience some time to view it.
+2. When you are talking, you effectively have to be almost shouting in order to be heard everywhere, project your voice!  Incidentally, if it is a secondary school group and they are getting a bit talkative, raising your own volume can get them to quiet up.  If this doesn't work, don't forget their teachers are there.
+3. 
