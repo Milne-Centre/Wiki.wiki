@@ -13,3 +13,7 @@ ffmpeg -r 25 -s 2048x2048 -i JCMW-v3%05d.jpg -vcodec libx264 -crf 15 -pix_fmt yu
 
 Any queries about the above you can ask me (Connor).  Note: when using full dome videos Quicktime is very good as it allows fisheye setting.
 
+5. New resource for planetarium shows which is apparently free and provided by ESO: https://www.eso.org/public/announcements/ann17019/?lang  &  http://www.data2dome.org/ .  Could prove useful when the current show becomes stale.
+
+
+
