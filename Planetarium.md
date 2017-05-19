@@ -11,10 +11,10 @@ Main mirror slider about halfway along the rail.
 Incline the flat mirror to get an even coverage on the Newtonian and then adjust the Newtonian to get a low horizon. You don't need much of the image behind the mirror.
 Adjust the zoom and focus on the projector to improve the image.
 
-Keeping the fan up high can cause the edge to lift slightly and allow light in but it will be a lot cooler that way.
+Keeping the fan on it's highest setting can cause the edge to lift slightly and allow light in but it will be a lot cooler that way.
 
-
-
+[Planetarium usage guide](https://github.com/Milne-Centre/Wiki/blob/master/AstrodomeSOP.docx)
+[Planetarium show script](https://github.com/Milne-Centre/Wiki/wiki/Planetarium-show-guide)
 [Planetarium Specs](http://www.eplanetarium.com/dome_2-ring.php)
 
 ![](https://raw.githubusercontent.com/Milne-Centre/Wiki/master/go-dome_2ring_6m.jpeg)
