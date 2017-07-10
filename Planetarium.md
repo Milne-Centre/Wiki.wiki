@@ -17,6 +17,9 @@ Keeping the fan on it's highest setting can cause the edge to lift slightly and 
 [Planetarium show script](https://github.com/Milne-Centre/Wiki/wiki/Planetarium-show-guide)
 [Planetarium Specs](http://www.eplanetarium.com/dome_2-ring.php)
 
+[Calibrating stellarium](http://www.stellarium.org/wiki/index.php/Setting_up_your_own_dome_using_Stellarium%27s_spheric_mirror_distortion_feature)
+[General Planetarium tips](http://paulbourke.net/dome/faq.html)
+
 ![](https://raw.githubusercontent.com/Milne-Centre/Wiki/master/go-dome_2ring_6m.jpeg)
 ![](https://raw.githubusercontent.com/Milne-Centre/Wiki/master/go-dome_sm_6m.jpeg)
 
