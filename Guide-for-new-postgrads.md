@@ -14,3 +14,8 @@ One irritating aspect of finder is that it doesn't list your home directory on t
 Open Finder and press CMD+SHIFT+H to enter your Home folder in Finder, then press CMD+ArrowUp to get into the Users folder, then simply drag the home directory over to the left-hand bar.
 
 [https://www.quora.com/How-do-I-find-my-home-directory-in-Mac-OS-10-9-5](https://www.quora.com/How-do-I-find-my-home-directory-in-Mac-OS-10-9-5)
+
+
+**Printing**
+
+Postgrads should have access to free university printing via the safecom network of printers. Alternatively, the printer in the old admin office (now housing Gareth and David) may be used for free. The IP address of this printer is 150.237.52.85 and this is displayed on the printer screen. To add this printer to your Mac use the 'add printer' function when trying to print a document and save the IP address.
