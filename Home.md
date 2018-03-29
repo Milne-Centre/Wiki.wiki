@@ -17,6 +17,7 @@ Why let others reinvent the wheel... share your wisdom here (because the Univers
 - [Regular meetings](https://github.com/Milne-Centre/Wiki/wiki/Regular-Meetings)
 - [Disk Storage](https://github.com/Milne-Centre/Wiki/wiki/Disk-Storage)
 - [Uploading MNRAS papers to arXiv](https://github.com/Milne-Centre/Wiki/wiki/Uploading-MNRAS-papers-to-the-arXiv)
+- [Thesis writing](https://github.com/Milne-Centre/Wiki/wiki/Thesis-writing)
 - How to update your university webpage
 - How to install Jupyter
 - HPC
